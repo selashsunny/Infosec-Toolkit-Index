@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 🛡️ infosec-toolkit-index
+# 🛡️ Infosec-Toolkit-Index
 
 **A curated directory of cybersecurity, OSINT, vulnerability assessment, reverse engineering, and developer utilities.**
 
